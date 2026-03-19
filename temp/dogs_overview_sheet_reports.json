@@ -1,0 +1,443 @@
+[
+  {
+    "sheet_index": 1,
+    "filenames": [
+      "dog_001.png",
+      "dog_002.png",
+      "dog_003.png",
+      "dog_004.png",
+      "dog_005.png",
+      "dog_006.png",
+      "dog_007.png",
+      "dog_008.png",
+      "dog_009.png",
+      "dog_010.png",
+      "dog_011.png",
+      "dog_012.png",
+      "dog_013.png",
+      "dog_014.png",
+      "dog_015.png",
+      "dog_016.png"
+    ],
+    "likely_ai_generated": [
+      "dog_006.png",
+      "dog_007.png",
+      "dog_008.png",
+      "dog_009.png",
+      "dog_016.png"
+    ],
+    "evidence": {
+      "dog_006.png": "Highly detailed pencil drawing of a dog with flowers, consistent with AI art style.",
+      "dog_007.png": "Watercolor painting of a dog swimming, smooth and fluid colors suggest digital artwork.",
+      "dog_008.png": "Oil painting style with dramatic lighting and brush strokes, unusual for regular photos.",
+      "dog_009.png": "Cartoon style with bright colors and exaggerated features, typical of AI-generated illustrations.",
+      "dog_016.png": "Sketch style artwork of a pug playing, clean and digitally rendered lines."
+    },
+    "breeds": [
+      "Golden Retriever",
+      "Pug"
+    ],
+    "artistic_styles": [
+      "photograph",
+      "pencil sketch",
+      "watercolor painting",
+      "oil painting",
+      "cartoon",
+      "digital sketch"
+    ],
+    "settings": [
+      "park",
+      "beach",
+      "living room",
+      "forest with autumn colors",
+      "indoor",
+      "lake",
+      "urban street",
+      "kitchen",
+      "outdoor cafe"
+    ],
+    "unusual_or_text_tiles": [
+      "dog_003.png",
+      "dog_012.png"
+    ],
+    "notes": "This sheet contains 16 images of dogs, mainly Golden Retrievers and Pugs. The images include a mix of realistic photographs in various natural and indoor settings, as well as multiple artistic interpretations such as pencil sketches, watercolor, oil paintings, and cartoons. Some images show dogs engaged in activities like playing, running, or resting. There are also two images featuring text elements: one with a newspaper dated 2026 and another with a March 2026 calendar."
+  },
+  {
+    "sheet_index": 2,
+    "filenames": [
+      "dog_017.png",
+      "dog_018.png",
+      "dog_019.png",
+      "dog_020.png",
+      "dog_021.png",
+      "dog_022.png",
+      "dog_023.png",
+      "dog_024.png",
+      "dog_025.png",
+      "dog_026.png",
+      "dog_027.png",
+      "dog_028.png",
+      "dog_029.png",
+      "dog_030.png",
+      "dog_031.png",
+      "dog_032.png"
+    ],
+    "likely_ai_generated": [
+      "dog_017.png",
+      "dog_018.png",
+      "dog_019.png",
+      "dog_025.png",
+      "dog_026.png",
+      "dog_027.png",
+      "dog_028.png",
+      "dog_029.png"
+    ],
+    "evidence": [
+      "dog_017.png - watercolor style, stylized flowers and soft shading",
+      "dog_018.png - cartoon style with exaggerated sunglasses and beach background",
+      "dog_019.png - painting in an ornate frame, highly stylized",
+      "dog_025.png - surreal lighting and idealized flowers, unnatural brightness",
+      "dog_026.png - detailed pencil sketch, artistic rendering",
+      "dog_027.png - watercolor effect on sunset beach scene",
+      "dog_028.png - painting-like forest background with dramatic lighting",
+      "dog_029.png - cartoon comic style with exaggerated features and text"
+    ],
+    "breeds": [
+      "Pug",
+      "German Shepherd",
+      "Husky"
+    ],
+    "artistic_styles": [
+      "watercolor",
+      "cartoon",
+      "realistic photo",
+      "pencil sketch",
+      "painting",
+      "comic"
+    ],
+    "settings": [
+      "beach",
+      "forest",
+      "urban street",
+      "snowy mountains",
+      "indoor",
+      "garden"
+    ],
+    "unusual_or_text_tiles": [
+      "dog_019.png (painting framed in a gallery)",
+      "dog_029.png (cartoon with text 'BARANBY')"
+    ],
+    "notes": "This sheet contains a mix of dog images, primarily Pugs, German Shepherds, and Huskies. The images include a blend of photographic realism and varying artistic renditions such as watercolor, cartoon, pencil sketch, and painted styles. Settings range from indoor and urban to natural environments like beaches, forests, and snowy mountains. Two tiles include unusual elements: a framed painting and a cartoon with text."
+  },
+  {
+    "sheet_index": 3,
+    "filenames": [
+      "dog_033.png",
+      "dog_034.png",
+      "dog_035.png",
+      "dog_036.png",
+      "dog_037.png",
+      "dog_038.png",
+      "dog_039.png",
+      "dog_040.png",
+      "dog_041.png",
+      "dog_042.png",
+      "dog_043.png",
+      "dog_044.png",
+      "dog_045.png",
+      "dog_046.png",
+      "dog_047.png",
+      "dog_048.png"
+    ],
+    "likely_ai_generated": [
+      "dog_036.png",
+      "dog_037.png",
+      "dog_038.png",
+      "dog_039.png",
+      "dog_046.png",
+      "dog_047.png",
+      "dog_048.png"
+    ],
+    "evidence": [
+      "dog_036.png: pencil sketch style, lacks photo realism",
+      "dog_037.png: watercolor painting style",
+      "dog_038.png: stylized, dramatic painted sky background",
+      "dog_039.png: cartoon style, indoor scene",
+      "dog_046.png: pencil sketch urban environment",
+      "dog_047.png: watercolor painting style with floral background",
+      "dog_048.png: cartoon style with bright saturated colors and fantasy beach setting"
+    ],
+    "breeds": [
+      "Siberian Husky",
+      "Corgi"
+    ],
+    "artistic_styles": [
+      "photorealism",
+      "pencil sketch",
+      "watercolor painting",
+      "cartoon",
+      "digital painting"
+    ],
+    "settings": [
+      "outdoor park",
+      "beach",
+      "mountain lake",
+      "forest",
+      "indoor living room",
+      "urban street",
+      "garden",
+      "autumn park",
+      "city cafe",
+      "fantasy beach"
+    ],
+    "unusual_or_text_tiles": [
+      "dog_039.png (thought bubble with icons)",
+      "dog_043.png (indoor TV screen visible with news)"
+    ],
+    "notes": "The sheet contains a mix of dog images featuring mainly Siberian Huskies and Corgis. Photographs show different outdoor settings like parks, beach, mountains, gardens, and urban spaces, alongside cozy indoor images. Several tiles are artistic renderings in pencil sketch, watercolor, and cartoon styles, some with fantasy or dramatic backgrounds. There is a notable variety from photorealism to highly stylized or illustrated representations."
+  },
+  {
+    "sheet_index": 4,
+    "filenames": [
+      "dog_049.png",
+      "dog_050.png",
+      "dog_051.png",
+      "dog_052.png",
+      "dog_053.png",
+      "dog_054.png",
+      "dog_055.png",
+      "dog_056.png",
+      "dog_057.png",
+      "dog_058.png",
+      "dog_059.png",
+      "dog_060.png",
+      "dog_061.png",
+      "dog_062.png",
+      "dog_063.png",
+      "dog_064.png"
+    ],
+    "likely_ai_generated": [
+      "dog_049.png",
+      "dog_056.png",
+      "dog_058.png",
+      "dog_059.png"
+    ],
+    "evidence": {
+      "dog_049.png": "Watercolor style painting of a corgi under a tree with autumn leaves, artistic brush strokes and texture",
+      "dog_050.png": "Photorealistic image indoors, natural photo quality",
+      "dog_051.png": "Clear outdoor photo with realistic lighting and focus",
+      "dog_052.png": "Outdoor photo with street setting and natural light",
+      "dog_053.png": "Studio indoor photo with banner and lighting equipment",
+      "dog_054.png": "Outdoor photo with toys on grass, natural lighting",
+      "dog_055.png": "Forest outdoor photo with realistic shadows and light",
+      "dog_056.png": "Sketch or pencil drawing tonal image, artistic style",
+      "dog_057.png": "Watercolor style painting with ocean and sunset background",
+      "dog_058.png": "Oil painting style, brush strokes and textured canvas",
+      "dog_059.png": "Cartoon style, illustrated dog with firetruck, flat colors",
+      "dog_060.png": "Photo of a dog statue in park with pigeons, realistic photo",
+      "dog_061.png": "Indoor photo with warm fireplace lighting",
+      "dog_062.png": "Outdoor park photo in autumn with natural light",
+      "dog_063.png": "Outdoor cafe scene with a dog, natural setting and signage",
+      "dog_064.png": "Outdoor street photo, natural lighting and focus"
+    },
+    "breeds": [
+      "Corgi",
+      "Dalmatian",
+      "Bulldog"
+    ],
+    "artistic_styles": [
+      "Watercolor",
+      "Photorealism",
+      "Sketch",
+      "Oil Painting",
+      "Cartoon"
+    ],
+    "settings": [
+      "Indoor kitchen",
+      "Outdoor park",
+      "Studio",
+      "Urban street",
+      "Forest",
+      "Cafe"
+    ],
+    "unusual_or_text_tiles": [
+      "dog_053.png",
+      "dog_056.png",
+      "dog_059.png",
+      "dog_063.png"
+    ],
+    "notes": "The sheet contains 16 tiles featuring mostly Dalmatians and some Bulldogs and a Corgi in various settings including indoor, urban, park, and forest. Several artistic styles are represented such as watercolor, sketch, oil painting, and cartoon. Some images include text or signs, like a graduation banner and a cafe specials board. Both photos and AI-generated/artistic images are present."
+  },
+  {
+    "sheet_index": 5,
+    "filenames": [
+      "dog_065.png",
+      "dog_066.png",
+      "dog_067.png",
+      "dog_068.png",
+      "dog_069.png",
+      "dog_070.png",
+      "dog_071.png",
+      "dog_072.png",
+      "dog_073.png",
+      "dog_074.png",
+      "dog_075.png",
+      "dog_076.png",
+      "dog_077.png",
+      "dog_078.png",
+      "dog_079.png",
+      "dog_080.png"
+    ],
+    "likely_ai_generated": [
+      "dog_066.png",
+      "dog_067.png",
+      "dog_069.png",
+      "dog_076.png",
+      "dog_078.png",
+      "dog_079.png"
+    ],
+    "evidence": {
+      "dog_066.png": "Highly detailed pencil sketch style with perfect shading and lines; uncommon in natural photos.",
+      "dog_067.png": "Watercolor painting style with brush strokes and artistic background.",
+      "dog_069.png": "Cartoon style with exaggerated expressions and speech bubble.",
+      "dog_076.png": "Pencil sketch with artistic floral background, not a real photo.",
+      "dog_078.png": "Cartoon style with speech bubble and anthropomorphic expression.",
+      "dog_079.png": "Illustrative painting style with heavy autumnal colors and brush texture."
+    },
+    "breeds": [
+      "Bulldog",
+      "Shiba Inu"
+    ],
+    "artistic_styles": [
+      "Photography",
+      "Pencil sketch",
+      "Watercolor painting",
+      "Cartoon / Comic",
+      "Illustrative painting"
+    ],
+    "settings": [
+      "Outdoors grassy yard",
+      "Indoor fireplace",
+      "Garden with autumn trees",
+      "Indoor kitchen cartoon setting",
+      "Christmas decorated living room",
+      "Japanese zen garden",
+      "Cherry blossom park",
+      "Urban street",
+      "Autumn forest",
+      "Snowy mountain",
+      "Lake at sunset",
+      "Cafe cartoon",
+      "Studio with trophy"
+    ],
+    "unusual_or_text_tiles": [
+      "dog_069.png",
+      "dog_078.png"
+    ],
+    "notes": "This sheet contains a mixture of photographic images and various artistic renderings of two main dog breeds: Bulldog and Shiba Inu. The Bulldog appears mostly in artistic and cozy indoor settings, including holiday themes, whereas the Shiba Inu features in diverse outdoor landscapes such as city streets, forests, snow, and lakes. The artistic pieces range from detailed pencil sketches and watercolor paintings to cartoon images with text and speech bubbles. There is also a studio portrait with a trophy signifying achievement."
+  },
+  {
+    "sheet_index": 6,
+    "filenames": [
+      "dog_081.png",
+      "dog_082.png",
+      "dog_083.png",
+      "dog_084.png",
+      "dog_085.png",
+      "dog_086.png",
+      "dog_087.png",
+      "dog_088.png",
+      "dog_089.png",
+      "dog_090.png",
+      "dog_091.png",
+      "dog_092.png",
+      "dog_093.png",
+      "dog_094.png",
+      "dog_095.png",
+      "dog_096.png"
+    ],
+    "likely_ai_generated": [
+      "dog_086.png",
+      "dog_087.png",
+      "dog_088.png",
+      "dog_089.png",
+      "dog_096.png"
+    ],
+    "evidence": [
+      "dog_086.png and dog_096.png are pencil sketch style drawings unlikely to be natural photos",
+      "dog_087.png and dog_089.png are watercolor style paintings",
+      "dog_088.png is an illustrated, cartoon style image",
+      "natural photos have typical lighting, natural detail, and realistic backgrounds, distinct from artistic styles"
+    ],
+    "breeds": [
+      "Beagle",
+      "Poodle"
+    ],
+    "artistic_styles": [
+      "Pencil Sketch",
+      "Watercolor Painting",
+      "Cartoon/Illustration"
+    ],
+    "settings": [
+      "Indoor",
+      "Outdoor Park",
+      "Beach",
+      "Garden",
+      "Urban Street",
+      "Caf\u00e9",
+      "Room with Fireplace",
+      "Field"
+    ],
+    "unusual_or_text_tiles": [
+      "dog_088.png (cartoon with ZZZ)",
+      "dog_093.png (text 'SUMMER SALE 2026')"
+    ],
+    "notes": "This sheet contains a mix of photographs and various artistic representations of dogs, primarily Beagles and Poodles. Photographs capture dogs in natural outdoor settings such as parks, beaches, and urban environments, as well as indoor settings like kitchens and cafes. Artistic tiles include pencil sketches, watercolors, and a cartoon-style image. Some tiles include textual elements like a sale advertisement and cartoon sleeping ZZZ symbols. The overall theme is dogs depicted in diverse styles and environments."
+  },
+  {
+    "sheet_index": 7,
+    "filenames": [
+      "dog_097.png",
+      "dog_098.png",
+      "dog_099.png",
+      "dog_100.png"
+    ],
+    "likely_ai_generated": [
+      true,
+      true,
+      true,
+      false
+    ],
+    "evidence": [
+      "stylized watercolor illustration with exaggerated features and whimsical elements",
+      "highly detailed and dramatic portrait with an ornate frame, showing artistic rendering",
+      "cartoon-style colorful and simplified depiction with fantastical elements",
+      "natural photo quality, realistic lighting, and natural shadows typical of a photograph"
+    ],
+    "breeds": [
+      "Poodle",
+      "Poodle",
+      "Poodle",
+      "Labrador Retriever (likely)"
+    ],
+    "artistic_styles": [
+      "watercolor",
+      "classical portrait",
+      "cartoon",
+      "photography"
+    ],
+    "settings": [
+      "garden with flowers",
+      "indoor museum or classical setting",
+      "park or outdoor cartoon scene",
+      "indoor cozy living room"
+    ],
+    "unusual_or_text_tiles": [
+      "none",
+      "none",
+      "none",
+      "text on fireplace '#Happy New Year 2026'"
+    ],
+    "notes": "The sheet contains four images of dogs, specifically poodles in artistic styles (watercolor, classical portrait, and cartoon) and one realistic photo of a dog lying in a cozy living room by a fireplace decorated for New Year 2026."
+  }
+]

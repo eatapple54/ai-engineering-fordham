@@ -1,0 +1,11 @@
+{
+  "breed": "golden_retriever",
+  "style": "photo",
+  "setting": "park",
+  "activity": "running",
+  "has_text": false,
+  "visible_text": "",
+  "likely_ai_generated": false,
+  "description": "Golden retriever running on grass in a park with a tennis ball in its mouth.",
+  "notes": "The image captures motion with sunlight filtering through trees and people blurred in the background."
+}

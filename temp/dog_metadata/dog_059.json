@@ -1,0 +1,11 @@
+{
+  "breed": "dalmatian",
+  "style": "cartoon",
+  "setting": "street",
+  "activity": "running",
+  "has_text": true,
+  "visible_text": "F.D.",
+  "likely_ai_generated": false,
+  "description": "A cartoon dalmatian dog running joyfully across a city street with a fire truck in the background.",
+  "notes": "The fire truck has the letters 'F.D.' indicating fire department, and the scene is set at sunset with tall buildings."
+}
