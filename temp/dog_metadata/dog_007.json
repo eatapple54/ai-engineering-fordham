@@ -1,0 +1,11 @@
+{
+  "breed": "golden_retriever",
+  "style": "painting",
+  "setting": "lake",
+  "activity": "swimming",
+  "has_text": false,
+  "visible_text": "",
+  "likely_ai_generated": false,
+  "description": "A watercolor painting of a golden retriever swimming happily in a lake surrounded by trees.",
+  "notes": "The dog's reflection is clearly shown in the calm water."
+}

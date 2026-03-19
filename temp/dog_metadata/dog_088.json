@@ -1,0 +1,11 @@
+{
+  "breed": "beagle",
+  "style": "cartoon",
+  "setting": "living_room",
+  "activity": "sleeping",
+  "has_text": true,
+  "visible_text": "zzz",
+  "likely_ai_generated": false,
+  "description": "A cartoon beagle dog sleeping peacefully in a cozy living room beside a fireplace, covered with a blanket.",
+  "notes": "The image includes warm lighting and a steaming cup on a side table, giving a homey atmosphere."
+}

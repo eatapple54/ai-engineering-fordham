@@ -1,0 +1,11 @@
+{
+  "breed": "corgi",
+  "style": "photo",
+  "setting": "living_room",
+  "activity": "sleeping",
+  "has_text": true,
+  "visible_text": "BREAKING NEWS",
+  "likely_ai_generated": false,
+  "description": "A corgi dog sleeping on a patterned rug in a cozy living room with a television showing a news broadcast in the background.",
+  "notes": "The room features natural light, a comfortable armchair, and a fireplace."
+}

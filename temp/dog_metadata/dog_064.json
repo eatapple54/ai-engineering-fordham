@@ -1,0 +1,11 @@
+{
+  "breed": "bulldog",
+  "style": "photo",
+  "setting": "street",
+  "activity": "standing",
+  "has_text": false,
+  "visible_text": "",
+  "likely_ai_generated": false,
+  "description": "A bulldog standing on a cobblestone street with buildings and people in the background.",
+  "notes": "The dog is on a red leash and appears to be attentive or serious."
+}
